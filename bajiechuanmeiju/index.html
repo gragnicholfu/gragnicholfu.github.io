@@ -1,0 +1,1010 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八戒传媒剧_短剧内容制作与投流_八戒传媒剧品牌官网</title>
+<meta name="description" content="八戒传媒剧是专注短剧内容生产与投放的品牌，提供现象级剧本孵化、竖屏精品剧集、版权合作与品牌定制，助力内容稳健出圈。">
+<meta name="keywords" content="八戒传媒剧,短剧,竖屏剧,内容制作,投流,剧本孵化">
+<meta property="og:title" content="八戒传媒剧_短剧内容制作与投流_八戒传媒剧品牌官网">
+<meta property="og:description" content="专注竖屏精品短剧与内容投放，八戒传媒剧以工业化流程打磨每一集。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.bajiechuanmeiju.com/">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-dark:#2e1f8f;
+  --brand-light:#eeeaff;
+  --accent:#ff6a3d;
+  --accent-soft:#ffe6de;
+  --ink:#1a1a2e;
+  --ink-2:#3a3a52;
+  --muted:#6b6b85;
+  --line:#e3e1f2;
+  --bg:#f7f6fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 8px 30px rgba(46,31,143,.10);
+  --shadow-h:0 16px 44px rgba(46,31,143,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ---------- 顶部提示条 ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand) 60%,var(--accent));
+  color:#fff;font-size:.85rem;padding:.5rem 0;
+}
+.topbar .wrap{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.topbar a{color:#fff;text-decoration:underline}
+
+/* ---------- 头部导航 ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.28rem;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(91,61,245,.35);
+}
+.logo:hover{text-decoration:none}
+nav.main{display:flex;align-items:center;gap:.2rem}
+nav.main a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:.18s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;background:var(--bg);
+  border:1px solid var(--line);border-radius:999px;padding:.32rem .5rem .32rem .8rem;
+}
+.search-box input{
+  border:none;background:transparent;outline:none;font:inherit;font-size:.9rem;width:9rem;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;font-weight:700;cursor:pointer;transition:.18s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:2.6rem;height:2.4rem;cursor:pointer;font-size:1.25rem;line-height:1;color:var(--brand-dark);
+}
+@media (max-width:1024px){
+  .search-box input{width:7rem}
+  nav.main a{padding:.4rem .6rem;font-size:.9rem}
+}
+@media (max-width:820px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.4rem 5vw .8rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.7rem .4rem;border-radius:10px}
+  .search-box{display:none}
+}
+
+/* ---------- 主视觉 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 520px at 78% -10%,rgba(255,106,61,.20),transparent 60%),
+             radial-gradient(900px 520px at 12% 10%,rgba(91,61,245,.22),transparent 62%),
+             linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.85rem,3.7vw,2.9rem);line-height:1.28;margin:.2rem 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 span{color:var(--brand)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-light);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.3rem .85rem;border-radius:999px;letter-spacing:1px;
+}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.3vw,1.1rem);margin:0 0 1.4rem;max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(91,61,245,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--muted)}
+.hero-art{position:relative}
+.hero-art img{
+  border-radius:24px;box-shadow:var(--shadow-h);border:6px solid #fff;
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.floating-tag{
+  position:absolute;background:#fff;border-radius:14px;padding:.5rem .9rem;
+  box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--brand-dark);
+  border:1px solid var(--line);
+}
+.ft-1{left:-.6rem;bottom:1.4rem;animation:float 5s ease-in-out infinite}
+.ft-2{right:.4rem;top:1.2rem;color:var(--accent);animation:float 6.5s ease-in-out infinite .6s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .floating-tag{display:none}
+}
+
+/* ---------- 通用区块 ---------- */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.4vw,2rem);margin:0 0 .6rem;letter-spacing:.5px;line-height:1.35;
+}
+.sec-head p{color:var(--muted);margin:0}
+.kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:.4rem}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1024px){.g-3,.g-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.g-3,.g-4,.g-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(46,31,143,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-h);border-color:#cfc6f8}
+.card h3{margin:.2rem 0 .55rem;font-size:1.1rem;line-height:1.4}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .ico{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.25rem;margin-bottom:.7rem;
+}
+.card:hover .ico{background:var(--brand);color:#fff;transition:.22s}
+
+/* 关于/双栏 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+.about-img img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.about-text h2{font-size:clamp(1.4rem,2.4vw,1.9rem);margin:.2rem 0 1rem}
+.about-text p{color:var(--ink-2);margin:0 0 .9rem}
+.tick-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.tick-list li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-2);font-size:.95rem}
+.tick-list li::before{
+  content:"✓";flex:none;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:.8rem;
+  display:grid;place-items:center;margin-top:.2rem;
+}
+
+/* 剧集展示 */
+.drama-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.drama-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-h)}
+.drama-card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10}
+.drama-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.drama-card:hover .thumb img{transform:scale(1.06)}
+.drama-card .badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(26,26,46,.82);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.drama-card .body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.drama-card h3{margin:0;font-size:1.05rem;line-height:1.4}
+.drama-card p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.drama-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted)}
+.drama-meta span{background:var(--bg);border-radius:999px;padding:.15rem .6rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;padding-top:.4rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .75rem;font-size:.8rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;transition:.18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#c1401a}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.act:active{transform:scale(.96)}
+
+/* 筛选标签 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.87rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(91,61,245,.28)}
+.hidden{display:none !important}
+.empty-hint{
+  padding:1.2rem;border:1px dashed var(--line);border-radius:14px;color:var(--muted);
+  text-align:center;font-size:.9rem;
+}
+
+/* 流程步骤 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+@media (max-width:1024px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  position:relative;transition:.22s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.7rem;font-weight:800;color:var(--brand-light);
+  display:block;line-height:1;margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .5rem;font-size:1.05rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* 数据条 */
+.stats-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#7a5cff);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+@media (max-width:760px){.stats-band{grid-template-columns:repeat(2,1fr)}}
+.stats-band strong{display:block;font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.2;font-weight:800}
+.stats-band span{font-size:.86rem;opacity:.86}
+
+/* 资讯列表 */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-light);
+  border-radius:14px;padding:1.1rem 1.3rem;transition:.2s;
+}
+.news-item:hover{border-left-color:var(--brand);box-shadow:var(--shadow);transform:translateX(4px)}
+.news-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.news-item h3{margin:.25rem 0 .4rem;font-size:1.05rem}
+.news-item p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;
+  color:var(--ink);padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-size:.98rem;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:1.1rem;flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:280px;padding-bottom:1.1rem}
+
+/* 订阅/联系 */
+.contact-band{
+  background:#fff;border:1px solid var(--line);border-radius:24px;
+  padding:clamp(1.8rem,4vw,2.8rem);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;
+}
+@media (max-width:820px){.contact-band{grid-template-columns:1fr}}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.form-row input{
+  flex:1 1 12rem;min-width:0;padding:.7rem 1rem;border:1px solid var(--line);border-radius:12px;
+  font:inherit;font-size:.94rem;background:var(--bg);
+}
+.form-row input:focus{outline:2px solid var(--brand);border-color:var(--brand);background:#fff}
+.form-note{font-size:.82rem;color:var(--muted);margin-top:.7rem}
+
+/* 页脚 */
+footer.site{
+  background:var(--ink);color:#c9c9dd;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:1rem;
+}
+footer.site a{color:#e4e1ff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+.foot-grid h3{color:#fff;font-size:1rem;margin:.2rem 0 .8rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.foot-grid p{font-size:.9rem;margin:.6rem 0 0;color:#a9a9c6}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#9a9ab8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast + 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(91,61,245,.4);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>八戒传媒剧 · 2026 冬季新剧季开启中，竖屏精品内容持续更新</span>
+    <span><a href="#dramas">查看在制剧集</a> · <a href="#contact">提交合作需求</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="八戒传媒剧首页">
+      <span class="mark" aria-hidden="true">八</span>八戒传媒剧
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#about">关于品牌</a>
+      <a href="#dramas">剧集矩阵</a>
+      <a href="#craft">制作流程</a>
+      <a href="#news">行业观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">商务合作</a>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" role="search" id="searchForm" onsubmit="return false;">
+        <label for="globalsearch" style="position:absolute;left:-9999px">搜索剧集</label>
+        <input id="globalsearch" type="search" placeholder="搜索剧集名称" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>竖屏短剧 · 内容工业化</span>
+        <h1 id="heroTitle">八戒传媒剧：让每一集<span>都有钩子</span>的短剧内容品牌</h1>
+        <p class="lead">
+          八戒传媒剧专注竖屏短剧的剧本孵化、精品摄制与内容投放，以数据驱动的选题机制和标准化制作流程，
+          把一集 60 秒的情绪浓度做到位，让观众在第 3 秒留下、在第 10 集追更。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#dramas">浏览剧集矩阵 →</a>
+          <a class="btn btn-ghost" href="#contact">商务合作咨询</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>380+</strong><span>完成剧集集数</span></div>
+          <div><strong>26部</strong><span>全年在制项目</span></div>
+          <div><strong>9.4亿</strong><span>累计内容曝光</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70"
+             alt="八戒传媒剧拍摄现场，导演与摄影团队正在为竖屏短剧布光" loading="eager" width="900" height="675">
+        <span class="floating-tag ft-1">竖屏 9:16 现场</span>
+        <span class="floating-tag ft-2">剧本围读进行中</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于品牌 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=900&q=70"
+             alt="八戒传媒剧主创团队在会议室讨论短剧分镜脚本" loading="lazy" width="900" height="720">
+      </div>
+      <div class="about-text">
+        <span class="kicker">About</span>
+        <h2 id="aboutTitle">关于八戒传媒剧</h2>
+        <p>
+          八戒传媒剧成立于内容行业转向竖屏表达的关键节点。我们相信短剧不是长剧的压缩版，而是一套独立的叙事语言：
+          前 15 秒建立冲突，中段保持情绪张力，结尾留下明确的追更理由。基于这样的判断，品牌搭建了从选题、
+          剧本、摄制到投放复盘的完整链路。
+        </p>
+        <p>
+          团队由小说编辑、编剧、导演、制片与投放运营共同组成。选题会每天复盘完播率与追更曲线，
+          让创作决策有据可依；拍摄端采用模块化场景与标准化灯光方案，在保证画质的同时压缩周期，
+          帮助内容更快进入测试阶段。
+        </p>
+        <ul class="tick-list">
+          <li>剧本三级评估：立意、钩子密度、人物弧光的书面打分机制</li>
+          <li>拍摄标准化：竖屏构图模板、场景库与服化道具复用清单</li>
+          <li>投流协同：剪辑版本 A/B 测试，按数据决定删留与节奏</li>
+          <li>版权合规：原创登记、授权链条留痕与内容审核双审制</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 剧集矩阵 -->
+  <section id="dramas" aria-labelledby="dramaTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Dramas</span>
+        <h2 id="dramaTitle">八戒传媒剧的剧集矩阵</h2>
+        <p>按题材筛选在制与已上线剧集，点击卡片上的互动按钮可以留下你的偏好，我们会把反馈带进下一次选题会。</p>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="剧集题材筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部剧集</button>
+        <button class="chip" data-filter="都市" role="tab" aria-selected="false">都市情感</button>
+        <button class="chip" data-filter="逆袭" role="tab" aria-selected="false">逆袭爽感</button>
+        <button class="chip" data-filter="古装" role="tab" aria-selected="false">古装轻喜</button>
+        <button class="chip" data-filter="悬疑" role="tab" aria-selected="false">悬疑短剧</button>
+      </div>
+
+      <div class="grid g-3" id="dramaGrid">
+
+        <article class="drama-card" data-cat="都市" data-title="夜班便利店的第七位客人">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=800&q=70"
+                 alt="都市情感短剧《夜班便利店的第七位客人》剧照，夜班店员在灯下整理货架" loading="lazy" width="800" height="500">
+            <span class="badge">都市情感</span>
+          </div>
+          <div class="body">
+            <h3>夜班便利店的第七位客人</h3>
+            <p>一档通宵营业的便利店，每晚都会出现同一位不买东西的客人。店员在记录本上写下日期，却发现答案早就藏在第一晚。</p>
+            <div class="drama-meta"><span>24集</span><span>单集 90 秒</span><span>已完结</span></div>
+            <div class="actions">
+              <button class="act like" data-type="like">♡ 喜欢 <b>126</b></button>
+              <button class="act save" data-type="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="逆袭" data-title="外卖箱里的商业机密">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70"
+                 alt="逆袭题材短剧《外卖箱里的商业机密》剧照，街头骑手穿过城市灯光" loading="lazy" width="800" height="500">
+            <span class="badge">逆袭爽感</span>
+          </div>
+          <div class="body">
+            <h3>外卖箱里的商业机密</h3>
+            <p>被裁员的项目经理跑起了外卖，一单送错地址的订单，把他带进了老东家最不愿被看到的会议室。</p>
+            <div class="drama-meta"><span>36集</span><span>单集 80 秒</span><span>更新中</span></div>
+            <div class="actions">
+              <button class="act like" data-type="like">♡ 喜欢 <b>289</b></button>
+              <button class="act save" data-type="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="古装" data-title="长安小饭馆掌柜的算盘">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=800&q=70"
+                 alt="古装轻喜短剧《长安小饭馆掌柜的算盘》剧照，古风街巷与屋檐光影" loading="lazy" width="800" height="500">
+            <span class="badge">古装轻喜</span>
+          </div>
+          <div class="body">
+            <h3>长安小饭馆掌柜的算盘</h3>
+            <p>一间撑不下去的小饭馆，因为掌柜把账本改成了菜谱，意外成了全城最难订的位子。</p>
+            <div class="drama-meta"><span>30集</span><span>单集 75 秒</span><span>已完结</span></div>
+            <div class="actions">
+              <button class="act like" data-type="like">♡ 喜欢 <b>174</b></button>
+              <button class="act save" data-type="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="悬疑" data-title="监控里的第十三个人">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70"
+                 alt="悬疑短剧《监控里的第十三个人》剧照，夜间走廊的监控视角画面" loading="lazy" width="800" height="500">
+            <span class="badge">悬疑短剧</span>
+          </div>
+          <div class="body">
+            <h3>监控里的第十三个人</h3>
+            <p>小区保安夜班回看录像，发现每天凌晨两点都多出一个人刷卡进楼，而门禁记录里只有十二户。</p>
+            <div class="drama-meta"><span>20集</span><span>单集 65 秒</span><span>更新中</span></div>
+            <div class="actions">
+              <button class="act like" data-type="like">♡ 喜欢 <b>356</b></button>
+              <button class="act save" data-type="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="都市" data-title="她的第二份简历">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70"
+                 alt="都市情感短剧《她的第二份简历》剧照，办公桌上的笔记本电脑与咖啡" loading="lazy" width="800" height="500">
+            <span class="badge">都市情感</span>
+          </div>
+          <div class="body">
+            <h3>她的第二份简历</h3>
+            <p>三十岁那年她重新写了一份简历，删掉了所有头衔，只留下四行字，反而让面试官抬起了头。</p>
+            <div class="drama-meta"><span>28集</span><span>单集 85 秒</span><span>已完结</span></div>
+            <div class="actions">
+              <button class="act like" data-type="like">♡ 喜欢 <b>212</b></button>
+              <button class="act save" data-type="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="逆袭" data-title="菜市场谈判专家">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=70"
+                 alt="逆袭题材短剧《菜市场谈判专家》剧照，清晨菜市场摊位与人群" loading="lazy" width="800" height="500">
+            <span class="badge">逆袭爽感</span>
+          </div>
+          <div class="body">
+            <h3>菜市场谈判专家</h3>
+            <p>帮母亲看摊的大学生凭一张嘴把房租谈下来，也把整条街的价格战谈进了另一条路。</p>
+            <div class="drama-meta"><span>32集</span><span>单集 78 秒</span><span>更新中</span></div>
+            <div class="actions">
+              <button class="act like" data-type="like">♡ 喜欢 <b>198</b></button>
+              <button class="act save" data-type="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-hint hidden" id="emptyHint" style="margin-top:1.4rem">没有匹配到剧集，试试其他关键词或切换题材分类。</p>
+    </div>
+  </section>
+
+  <!-- 制作流程 -->
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Craft</span>
+        <h2 id="craftTitle">一部八戒传媒剧的诞生流程</h2>
+        <p>短剧的胜负在前三秒，但决定前三秒的，是后面整套工业化流程。我们把内容生产拆成四个可复盘、可复用的阶段。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选题与立项</h3>
+          <p>从热榜结构、评论区情绪与投放数据中提炼母题，用一句话说清「谁在什么处境下做了什么选择」，再决定是否立项。</p>
+        </div>
+        <div class="step">
+          <h3>剧本与围读</h3>
+          <p>十二集一组的单元化剧本，每集结尾必须留下钩子。围读阶段由导演与投放同事共同标注节奏点，提前削减拖沓段落。</p>
+        </div>
+        <div class="step">
+          <h3>竖屏摄制</h3>
+          <p>模块化场景、标准化灯光与九宫格构图模板，保证竖屏画面主体清晰。同期收音配合后期字幕，适配静音观看场景。</p>
+        </div>
+        <div class="step">
+          <h3>测试与投放</h3>
+          <p>剪出三个开场版本做小流量测试，按完播率与追更率决定主版本，再放大投放，并把结论归档给下一部剧的剧本会。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据带 -->
+  <section aria-label="品牌数据">
+    <div class="wrap">
+      <div class="stats-band">
+        <div><strong>1,120</strong><span>年度剧本评估份数</span></div>
+        <div><strong>72 小时</strong><span>单集平均制作周期</span></div>
+        <div><strong>58.6%</strong><span>优质剧集平均完播率</span></div>
+        <div><strong>41 家</strong><span>长期合作品牌客户</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务能力 -->
+  <section aria-labelledby="serviceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Services</span>
+        <h2 id="serviceTitle">八戒传媒剧提供的四类合作方式</h2>
+        <p>无论是平台内容补充、品牌定制，还是剧本与版权层面，我们都能提供成熟的合作接口。</p>
+      </div>
+      <div class="grid g-4">
+        <div class="card">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>平台定制剧</h3>
+          <p>按平台用户画像定制题材与节奏，提供从剧本到成片的交付，并按集数与题材分类归档，方便平台排播。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">🏷️</div>
+          <h3>品牌植入剧</h3>
+          <p>把品牌信息写进人物动机与剧情冲突里，避免生硬露出，让产品在剧情推进中自然完成一次记忆点植入。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">✍️</div>
+          <h3>剧本工坊</h3>
+          <p>面向小说作者与内容机构开放剧本改写服务，保留原著人物与情绪内核，重构为适合竖屏的短剧结构。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">📚</div>
+          <h3>版权与分账</h3>
+          <p>提供原创题材的版权登记、授权链条梳理与分账方案设计，让内容资产在多个渠道里稳定产生回报。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业观察 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insights</span>
+        <h2 id="newsTitle">八戒传媒剧的内容观察</h2>
+        <p>我们把制作现场的判断写成短文，记录短剧行业真实发生的变化，也记录我们踩过和绕过的坑。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>竖屏首帧的价值正在被重新定义</h3>
+          <p>过去我们把首帧当作封面，现在它更像一场开场考试：观众在不到两秒内决定滑动还是留下。八戒传媒剧在近期的测试中发现，把冲突前置到画面之外、用声音先建立情绪，完播率的提升比换封面更明显。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-14">2026-11-14</time>
+          <h3>单集时长缩短后，编剧要处理的是什么</h3>
+          <p>当单集从 90 秒走向 60 秒，被压缩的不只是台词，而是信息密度。有效的做法是删掉解释性的对话，把因果交给一个动作或一次沉默，让观众自己补上逻辑，这样反而更容易形成讨论。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-02">2026-11-02</time>
+          <h3>短剧投放从「买量」走向「内容诊断」</h3>
+          <p>投放团队与编剧坐到同一张桌子上之后，剪辑版本的差异开始带来结构性变化。某部都市情感剧通过调整第 7 集的钩子位置，追更曲线在剧情中段出现明显回升，这比单纯加大投放更有说服力。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-19">2026-10-19</time>
+          <h3>原创登记与内容审核，是短剧的隐形基础设施</h3>
+          <p>节奏快的项目最容易忽略合规。八戒传媒剧把版权登记与内容双审嵌入流程：剧本定稿即登记，成片出片前完成两道审核，减少上线后的返工成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于八戒传媒剧的常见问题</h2>
+        <p>合作方与观众最常问到的问题，整理在这里。点击问题即可展开查看答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一部八戒传媒剧从立项到上线需要多久？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>标准流程下，一部 24 集左右的竖屏短剧，从选题立项到完成拍摄通常需要 4 至 6 周，其中剧本与围读占三分之一时间。后期与素材版本测试约需 1 至 2 周，具体会根据题材复杂度和场景数量浮动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">品牌方可以参与到什么程度？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>我们建议品牌方参与前期共创会，把品牌想传达的价值点与目标人群说清楚。剧本阶段会有两次确认节点，拍摄后可共同确认呈现方式。我们更倾向于让品牌信息服务于人物动机，而不是打断剧情节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小说或漫画可以改编成短剧吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。剧本工坊会评估原著的钩子密度与人物关系，保留核心情绪和关键场面，重构为适合竖屏的分集结构。改编前需要确认权利链条完整，我们会提供授权梳理的协助清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">剧集在哪里可以观看？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>八戒传媒剧的作品会按题材与题材档期，在多家内容平台同步上线，部分剧集也会在品牌官方账号发布片段。具体上线信息会在剧集更新公告中同步，关注页面动态即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向八戒传媒剧投稿或提交剧本？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可通过页面底部的商务联系入口提交，附上故事一句话简介、主要人物关系与前三集大纲即可。我们会在收到后的十个工作日内给出初步反馈，未通过的作品也会说明原因。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact-band">
+        <div>
+          <span class="kicker">Contact</span>
+          <h2 id="contactTitle" style="margin:.2rem 0 .8rem;font-size:clamp(1.4rem,2.4vw,1.9rem)">和八戒传媒剧一起做下一部剧</h2>
+          <p style="color:var(--ink-2);margin:0 0 .6rem">
+            留下你的联系方式，我们会根据你的合作方向安排对应负责人回电。无论是平台排播、品牌定制、
+            剧本投稿还是版权授权，都可以从这里开始。
+          </p>
+          <p style="color:var(--muted);font-size:.9rem;margin:0">
+            商务邮箱：bd@bajiechuanmeiju.com ｜ 投稿邮箱：script@bajiechuanmeiju.com
+          </p>
+        </div>
+        <div>
+          <form class="form-row" id="contactForm" onsubmit="return false;" aria-label="合作需求提交">
+            <label for="cname" style="position:absolute;left:-9999px">称呼</label>
+            <input id="cname" type="text" placeholder="您的称呼" autocomplete="name">
+            <label for="cphone" style="position:absolute;left:-9999px">联系方式</label>
+            <input id="cphone" type="text" placeholder="微信 / 手机号" autocomplete="tel">
+            <button class="btn btn-primary" type="submit" style="flex:1 1 100%;justify-content:center">提交合作需求</button>
+          </form>
+          <p class="form-note">提交即表示同意我们通过所留方式与你联系，信息仅用于合作沟通。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>八戒传媒剧</h3>
+        <p>专注竖屏短剧内容的剧本孵化、精品摄制与投放复盘，用工业化流程稳定产出有钩子、有情绪、有追更的剧集。</p>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <ul>
+          <li><a href="#about">关于品牌</a></li>
+          <li><a href="#dramas">剧集矩阵</a></li>
+          <li><a href="#craft">制作流程</a></li>
+          <li><a href="#news">行业观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作方向</h3>
+        <ul>
+          <li><a href="#contact">平台定制剧</a></li>
+          <li><a href="#contact">品牌植入剧</a></li>
+          <li><a href="#contact">剧本工坊</a></li>
+          <li><a href="#contact">版权与分账</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">商务合作</a></li>
+          <li>bd@bajiechuanmeiju.com</li>
+          <li>工作日 10:00 - 19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 八戒传媒剧 · 内容与版权保留，未经授权禁止转载</span>
+      <span>竖屏短剧内容制作 · 剧本孵化 · 内容投放</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 / 收藏 */
+  document.getElementById('dramaGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    var type = btn.dataset.type;
+    if(type === 'like'){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+        btn.firstChild.textContent = '♡ 喜欢 ';
+        showToast('已取消喜欢');
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        btn.firstChild.textContent = '♥ 已喜欢 ';
+        showToast('已记录你的喜好，会带进选题会');
+      }
+    }
+    if(type === 'save'){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入追剧清单');
+      }
+    }
+  });
+
+  /* 题材筛选 */
+  var chips = document.querySelectorAll('#filters .chip');
+  var cards = document.querySelectorAll('#dramaGrid .drama-card');
+  var emptyHint = document.getElementById('emptyHint');
+  function applyFilter(filter){
+    var visible = 0;
+    cards.forEach(function(card){
+      var show = (filter === 'all') || (card.dataset.cat === filter);
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('hidden', visible !== 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('globalsearch');
+  var searchForm = document.getElementById('searchForm');
+  function doSearch(){
+    var kw = searchInput.value.trim();
+    if(!kw){
+      applyFilter('all');
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chips[0].classList.add('active');
+      chips[0].setAttribute('aria-selected','true');
+      showToast('已显示全部剧集');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var hit = card.dataset.title.indexOf(kw) > -1 || card.dataset.cat.indexOf(kw) > -1;
+      card.classList.toggle('hidden', !hit);
+      if(hit) visible++;
+    });
+    emptyHint.classList.toggle('hidden', visible !== 0);
+    if(visible > 0){
+      document.getElementById('dramas').scrollIntoView({behavior:'smooth'});
+      showToast('找到 ' + visible + ' 部相关剧集');
+    }else{
+      showToast('没有找到相关剧集，换个关键词试试');
+    }
+  }
+  searchForm.addEventListener('submit', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 联系表单反馈 */
+  document.getElementById('contactForm').addEventListener('submit', function(){
+    var name = document.getElementById('cname').value.trim();
+    var phone = document.getElementById('cphone').value.trim();
+    if(!name || !phone){
+      showToast('请填写称呼与联系方式');
+      return;
+    }
+    showToast('已收到，' + name + '，我们会尽快与你联系');
+    document.getElementById('cname').value = '';
+    document.getElementById('cphone').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "八戒传媒剧",
+      "description": "八戒传媒剧是专注竖屏短剧内容生产与投放的品牌，提供剧本孵化、精品摄制、品牌定制与版权合作。",
+      "url": "https://www.bajiechuanmeiju.com/",
+      "logo": "https://www.bajiechuanmeiju.com/logo.png",
+      "slogan": "让每一集都有钩子"
+    },
+    {
+      "@type": "WebSite",
+      "name": "八戒传媒剧",
+      "url": "https://www.bajiechuanmeiju.com/",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.bajiechuanmeiju.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "八戒传媒剧",
+      "url": "https://www.bajiechuanmeiju.com/",
+      "email": "bd@bajiechuanmeiju.com",
+      "foundingDate": "2021-05-18",
+      "sameAs": [
+        "https://www.bajiechuanmeiju.com/"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "一部八戒传媒剧从立项到上线需要多久？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "标准流程下，一部24集左右的竖屏短剧，从选题立项到完成拍摄通常需要4至6周，后期与素材版本测试约需1至2周。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "品牌方可以参与到什么程度？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "品牌方可参与前期共创会与剧本两次确认节点，我们倾向于让品牌信息服务于人物动机，而非打断剧情节奏。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何向八戒传媒剧投稿或提交剧本？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可通过页面商务联系入口提交，附故事一句话简介、主要人物关系与前三集大纲，十个工作日内给出初步反馈。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
